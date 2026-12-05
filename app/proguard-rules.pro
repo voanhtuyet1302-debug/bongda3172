@@ -1,0 +1,3 @@
+-keep class com.tvbox.xoilaclive.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn org.jsoup.**

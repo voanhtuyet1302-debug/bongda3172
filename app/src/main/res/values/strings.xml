@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xoilac TV Box</string>
+    <string name="watch_now">XEM NGAY</string>
+    <string name="status_live">ĐANG TRỰC TIẾP</string>
+    <string name="status_upcoming">SẮP DIỄN RA</string>
+</resources>

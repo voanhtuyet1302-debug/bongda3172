@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#090909</color>
+    <color name="bg_filter_bar">#111111</color>
+    <color name="bg_card">#121212</color>
+    <color name="bg_card_focused">#19241D</color>
+    <color name="border_subtle">#262626</color>
+    <color name="green_live_bg">#0E7A27</color>
+    <color name="green_live_stroke">#22C55E</color>
+    <color name="green_button">#14B850</color>
+    <color name="green_focus">#00E676</color>
+    <color name="chip_bg">#1E2328</color>
+    <color name="chip_selected_bg">#2B333B</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8B8B8</color>
+</resources>
